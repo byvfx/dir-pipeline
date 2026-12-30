@@ -100,3 +100,7 @@ Requires Go 1.21 or later.
 ```bash
 go build -o dirpipe .
 ```
+
+## License
+
+[MIT](LICENSE)
